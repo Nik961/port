@@ -1,0 +1,183 @@
+/* ═══════ VERA SHOWCASE (Capabilities Section) ═══════ */
+
+.vera-showcase {
+  width: 100%;
+}
+
+.showcase-fold {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.showcase-fold-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
+  align-items: center;
+  gap: 0;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  width: 100%;
+}
+
+.showcase-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.showcase-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 900;
+  line-height: 1.25;
+  color: var(--text);
+  margin: 0;
+}
+
+.showcase-text h3 span {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.showcase-text .showcase-desc {
+  margin-top: 1rem;
+  max-width: 28rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.showcase-text .showcase-kpi {
+  margin-top: 1rem;
+  display: inline-block;
+  border-radius: 9999px;
+  background: var(--accent-light);
+  padding: 0.5rem 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.showcase-text .showcase-counter {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.showcase-text .showcase-counter .counter-current {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.showcase-text .showcase-counter .counter-sep {
+  opacity: 0.4;
+}
+
+.showcase-text .showcase-counter .counter-total {
+  opacity: 0.6;
+}
+
+.showcase-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 2rem;
+}
+
+.showcase-visual-inner {
+  position: relative;
+  transform: scale(0.6);
+  transform-origin: top center;
+  margin-bottom: -200px;
+}
+
+/* ─── Keyframe Animations ─── */
+@keyframes voiceWaveBar {
+  0%   { height: 5px; }
+  100% { height: 26px; }
+}
+
+@keyframes voicePulseRing {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50%      { transform: scale(1.18); opacity: 0.2; }
+}
+
+@keyframes voiceTextIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Mobile section heading ─── */
+.showcase-mobile-heading {
+  display: none;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .showcase-fold-inner {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.25rem;
+    gap: 1rem;
+  }
+
+  .showcase-text {
+    padding: 0;
+  }
+
+  .showcase-text h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .showcase-text .showcase-desc {
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  .showcase-text .showcase-kpi {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .showcase-text .showcase-counter {
+    display: none;
+  }
+
+  .showcase-visual {
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .showcase-visual-inner {
+    transform: scale(0.42);
+    transform-origin: top center;
+    margin-bottom: -350px;
+    margin-left: -218px;
+    margin-right: -218px;
+    margin-top: 2rem;
+  }
+
+  .voice-cmd-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .showcase-visual-inner {
+    transform: scale(0.55);
+  }
+}
